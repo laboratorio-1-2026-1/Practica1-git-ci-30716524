@@ -1,0 +1,1 @@
+Esta práctica fue diseñada para evaluar nuestra capacidad de manejar git y github
